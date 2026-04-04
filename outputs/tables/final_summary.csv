@@ -1,0 +1,13 @@
+Report,Year,Period,Words,Sentiment,Score,Stance,Dominant Topic
+Apr-2020,2020,H1,35698,Negative,-0.9346,🦅 Hawkish,🏦 Liquidity & Banking System
+Oct-2020,2020,H2,36250,Positive,0.2475,🦅 Hawkish,🌍 Global Economy & External Risks
+Apr-2021,2021,H1,34572,Positive,0.9717,🦅 Hawkish,🌍 Global Economy & External Risks
+Oct-2021,2021,H2,37183,Positive,0.9885,🦅 Hawkish,📈 Growth & Output
+Apr-2022,2022,H1,37447,Positive,0.9517,🦅 Hawkish,💱 Exchange Rate & Trade
+Sep-2022,2022,H2,33545,Positive,0.9741,🦅 Hawkish,💱 Exchange Rate & Trade
+Apr-2023,2023,H1,30206,Positive,0.9905,🦅 Hawkish,💰 Inflation & Price Dynamics
+Oct-2023,2023,H2,33073,Positive,0.9291,🦅 Hawkish,🌾 Agriculture & Food Prices
+Apr-2024,2024,H1,46154,Positive,0.9461,🦅 Hawkish,🌾 Agriculture & Food Prices
+Oct-2024,2024,H2,35523,Positive,0.9854,🦅 Hawkish,📈 Growth & Output
+Apr-2025,2025,H1,46603,Positive,0.9701,🦅 Hawkish,🌾 Agriculture & Food Prices
+Oct-2025,2025,H2,46062,Positive,0.9866,🦅 Hawkish,🌾 Agriculture & Food Prices
